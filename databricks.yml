@@ -1,0 +1,21 @@
+bundle:
+  name: lakehouse-sismico-aovivo
+
+include:
+  - resources/*.yml
+
+variables:
+  ano:
+    description: Ano de referência para ingestão dos terremotos
+    default: "2025"
+  extrair:
+    description: Se deve extrair da API (sim) ou usar dados já existentes (nao)
+    default: "sim"
+
+targets:
+  dev:
+    mode: development
+    default: true
+
+  prod:
+    mode: production
